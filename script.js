@@ -38,8 +38,9 @@ function syncGuestRows(){
     const visible=isAttending() && i<count;
     row.hidden=!visible;
     const name=row.querySelector('input[type="text"]');
+    row.querySelectorAll("input,textarea").forEach(input=>input.disabled=!visible);
     name.required=visible;
-    row.querySelectorAll('[data-menu-field] input').forEach(input=>input.required=visible&&dinnerSelected());
+    row.querySelectorAll('[data-menu-field] input').forEach(input=>{input.required=visible&&dinnerSelected();input.disabled=!visible||!dinnerSelected();});
     row.querySelector('[data-menu-field]').hidden=!dinnerSelected();
   });
 }
@@ -53,7 +54,7 @@ attendance.forEach(r=>r.addEventListener('change',syncAttendance));
 guestCount.addEventListener('change',syncGuestRows);
 
 wholeDay.addEventListener('change',()=>{
-  partChecks.forEach(c=>{c.checked=wholeDay.checked;c.disabled=wholeDay.checked});
+  partChecks.forEach(c=>{c.checked=wholeDay.checked;c.disabled=false});
   syncGuestRows();
 });
 partChecks.forEach(c=>c.addEventListener('change',()=>{if(!c.checked)wholeDay.checked=false;syncGuestRows()}));

@@ -41,3 +41,6 @@ a{color:inherit}.grain{position:fixed;inset:0;pointer-events:none;opacity:.08;z-
 /* V2 image/logo refinements */
 .brand{display:flex;align-items:center;height:100%}.brand-logo{width:58px;height:58px;object-fit:contain}.hero-monogram-img{width:132px;height:132px;object-fit:contain;margin:4px 0 10px;filter:drop-shadow(0 5px 10px rgba(181,140,53,.10))}.venue-card{padding:0;background:#1f2a22}.venue-card .venue-photo{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center;z-index:1}.stay-more-info{font-size:13px;color:var(--muted);border-left:2px solid var(--gold);padding-left:13px;margin-top:18px}.footer-monogram-img{display:block;width:118px;height:118px;object-fit:contain;margin:0 auto 4px}.form-status{min-height:1.5em;margin:14px 0 0;text-align:right;color:var(--olive-dark);font-size:13px;font-weight:700}.submit-button:disabled{opacity:.68;cursor:wait;transform:none!important}
 @media (max-width:650px){.brand-logo{width:50px;height:50px}.hero-monogram-img{width:112px;height:112px}.footer-monogram-img{width:104px;height:104px}.form-status{text-align:center}}
+
+/* V3: preserve the entire family portrait at all viewport sizes. */
+.hero-photo>img:first-child{height:auto;max-height:none;object-fit:contain;display:block;}
