@@ -48,7 +48,7 @@ a{color:inherit}.grain{position:fixed;inset:0;pointer-events:none;opacity:.08;z-
 .hero-floral {
     z-index: 5;
     mix-blend-mode: normal;
-    width: 35% !important;
+    width: 48% !important;
     right: -5% !important;
     top: -4% !important;
 }
