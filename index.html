@@ -8,6 +8,10 @@
   <title>Robbert & Mellanie — 27 maart 2027</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="styles.css" />
+  <style>
+    @media (min-width: 951px) { #programma .timeline { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+    @media (max-width: 650px) { #programma .timeline time { font-size: 16px; } }
+  </style>
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -59,7 +63,7 @@
       <div class="section-heading reveal">
         <p class="eyebrow">De dag</p>
         <h2>Programma</h2>
-        <p>Een dag vol liefde, gezelligheid en mooie momenten — van de eerste ontvangst tot de laatste dans.</p>
+        <p>Een dag vol liefde, gezelligheid en mooie momenten: van de eerste ontvangst tot de laatste dans.</p>
       </div>
       <div class="timeline section-shell">
         <article class="timeline-item reveal">
@@ -76,6 +80,9 @@
         </article>
         <article class="timeline-item reveal">
           <div class="time-icon">✺</div><time>21:00</time><h3>Feest</h3><p>De muziek gaat aan en de voetjes van de vloer.</p>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="time-icon">☾</div><time>Ca. 00:00</time><h3>Einde feest</h3><p>De laatste dans.</p>
         </article>
       </div>
     </section>
@@ -136,7 +143,7 @@
           <div class="stay-icon">⌂</div>
           <h3>Slapen in de kas</h3>
           <p>Voor wie het leuk vindt om de nacht op de trouwlocatie door te brengen, is er de mogelijkheid om met een <strong>eigen tentje</strong> in de kas te slapen.</p>
-          <p>Neem je eigen tent, matje en slaapspullen mee. De volgende ochtend staat er om <strong>10:30 uur</strong> een ontbijtje klaar voor wie gezellig wil aanschuiven.</p>
+          <p>Neem je eigen tent, luchtbedje en slaapspullen mee. De volgende ochtend staat er om <strong>10:30 uur</strong> een ontbijtje klaar voor wie gezellig wil aanschuiven.</p>
           <p class="stay-more-info">Als je je hiervoor via RSVP aanmeldt, volgt later meer praktische informatie over het overnachten.</p>
           <span class="pill">Aanmelden via RSVP</span>
         </article>
@@ -168,7 +175,7 @@
         <article class="practical-card gift reveal">
           <p class="eyebrow">Cadeauwens</p>
           <h2>Het mooiste cadeau</h2>
-          <p>Jullie aanwezigheid is voor ons het mooiste cadeau. Willen jullie ons extra verrassen, dan waarderen we een bijdrage in de vorm van een envelop.</p>
+          <p>Jullie aanwezigheid is voor ons het mooiste cadeau. Wil je toch nog iets anders geven, dan waarderen we een bijdrage in de vorm van een envelop.</p>
           <img src="assets/heart-hands.webp" alt="Handen in hartvorm in warme botanische bruiloftssfeer" />
         </article>
         <div class="faq reveal reveal-delay">
@@ -176,11 +183,19 @@
           <h2>Praktische info</h2>
           <details open>
             <summary>Kan ik mijn kinderen meenemen?</summary>
-            <p>Om onze dag zo persoonlijk mogelijk te vieren, hebben we onze uitnodigingen gericht aan alle gasten die we graag verwelkomen.</p>
+            <p>We vieren deze bijzondere dag graag met onze persoonlijk uitgenodigde gasten. De kinderen die wij op deze dag verwelkomen, zijn eveneens persoonlijk uitgenodigd.</p>
           </details>
           <details>
-            <summary>Bij wie kan ik terecht met een vraag of verrassing?</summary>
-            <p>Heb je een vraag, een leuk idee of ben je stiekem iets aan het voorbereiden? Neem dan gerust contact op met Margreet Mallens via <a href="mailto:margreetmallens@hotmail.com">margreetmallens@hotmail.com</a>.</p>
+            <summary>Ik wil jullie verrassen. Hoe regel ik dat?</summary>
+            <p>Heb je een leuke verrassing, speech of ander geheim plan voor ons in gedachten? Houd het vooral geheim en vermeld het niet in het aanmeldformulier. Neem hiervoor rechtstreeks contact op met Margreet Mallens via <a href="mailto:margreetmallens@hotmail.com">margreetmallens@hotmail.com</a>.</p>
+          </details>
+          <details>
+            <summary>Bij wie kan ik op de dag zelf terecht met vragen?</summary>
+            <p>Op de dag zelf kun je met vragen terecht bij onze lieve zussen en zeer gewaardeerde ceremoniemeesters Dominique en Carolien. Zij helpen je graag verder, zodat wij onbezorgd kunnen genieten van deze bijzondere dag!</p>
+          </details>
+          <details>
+            <summary>Wat als ik voor de eindtijd moet vertrekken?</summary>
+            <p>Doe gerust een Houdini! Is het voor jou tijd om naar huis te gaan? Voel je vooral niet verplicht om uitgebreid afscheid te nemen. Sluip lekker stilletjes weg en doe een Houdini! Dan kunnen wij lekker doorfeesten en houden we de dansvloer samen zo lang mogelijk vol.</p>
           </details>
           <details>
             <summary>Kan ik mijn auto laten staan?</summary>
@@ -207,10 +222,10 @@
         <input type="checkbox" name="botcheck" class="visually-hidden" tabindex="-1" autocomplete="off" />
 
         <div class="form-section">
-          <div class="form-section-title"><span>01</span><div><h3>Jullie</h3><p>Begin met het huishouden of stel waarvoor je invult.</p></div></div>
+          <div class="form-section-title"><span>01</span><div><h3>Genodigden</h3><p>Vul hier de namen in die op de uitnodiging staan.</p></div></div>
           <div class="field-grid two">
-            <label>Huishouden / stel
-              <input type="text" name="huishouden" placeholder="Bijv. Familie Jansen" required />
+            <label>Genodigden
+              <input type="text" name="huishouden" placeholder="Namen op de uitnodiging" required />
             </label>
             <label>Aantal gasten
               <select id="guest-count" name="aantal_gasten" required>
@@ -231,7 +246,7 @@
 
         <div id="attending-fields">
           <div class="form-section">
-            <div class="form-section-title"><span>02</span><div><h3>Welke momenten?</h3><p>Kies de hele dag of de onderdelen waarbij jullie aanwezig zijn.</p></div></div>
+            <div class="form-section-title"><span>02</span><div><h3>Welke momenten?</h3><p>Iedereen is de hele dag welkom. Mocht je slechts een gedeelte kunnen bijwonen, dan kun je dat hieronder aangeven.</p></div></div>
             <fieldset class="activities" id="activities">
               <legend class="visually-hidden">Activiteiten</legend>
               <label><input id="whole-day" type="checkbox" name="activiteiten" value="Hele dag" /><span><b>Hele dag</b><small>Alle onderstaande onderdelen</small></span></label>
@@ -323,6 +338,7 @@
             </div>
             <label class="full-width">Nog iets dat we moeten weten?
               <textarea name="algemene_opmerking" rows="4" placeholder="Een vraag, bijzonderheid of andere opmerking (optioneel)"></textarea>
+              <small>Een verrassing voor ons? Vermeld die hier liever niet, maar neem rechtstreeks contact op met <a href="mailto:margreetmallens@hotmail.com">Margreet Mallens</a>.</small>
             </label>
           </div>
         </div>
